@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "848830628333",
+    "project_id": "safehome-9f600",
+    "storage_bucket": "safehome-9f600.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:848830628333:android:69eedfc76d80731243a7e4",
+        "android_client_info": {
+          "package_name": "com.rafaggt.safehome"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzFVmS4bW5wrSWtIXXZd87Suq3XjZpn50"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
